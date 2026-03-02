@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - iSelect AI 智能照片筛选</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding: 140px 0 80px;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 16px;
+        }
+        .page-header p {
+            font-size: 20px;
+            color: var(--text-light);
+        }
+        .contact-section {
+            padding: 80px 0;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .contact-form h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--secondary);
+            margin-bottom: 24px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            font-size: 15px;
+            transition: border-color 0.2s;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .contact-form .btn {
+            width: 100%;
+        }
+        .contact-info {
+            padding: 40px;
+        }
+        .contact-info h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--secondary);
+            margin-bottom: 24px;
+        }
+        .contact-methods {
+            margin-bottom: 40px;
+        }
+        .contact-method {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .contact-method:last-child {
+            border-bottom: none;
+        }
+        .contact-method-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(14, 165, 233, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        .contact-method-text h4 {
+            font-weight: 600;
+            color: var(--secondary);
+            margin-bottom: 4px;
+        }
+        .contact-method-text p {
+            color: var(--text-light);
+        }
+        .contact-method-text a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .contact-method-text a:hover {
+            text-decoration: underline;
+        }
+        .faq {
+            margin-top: 40px;
+        }
+        .faq h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--secondary);
+            margin-bottom: 16px;
+        }
+        .faq-item {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-question {
+            font-weight: 500;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+        .faq-answer {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">iSelect</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">首页</a>
+                    <a href="features.html">功能</a>
+                    <a href="pricing.html">价格</a>
+                    <a href="download.html">下载</a>
+                    <a href="contact.html" class="active">联系</a>
+                </div>
+                <a href="download.html" class="btn btn-primary">立即下载</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>联系我们</h1>
+            <p>有任何问题？我们随时为你服务</p>
+        </div>
+    </div>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- 联系表单 -->
+                <div class="contact-form">
+                    <h2>发送消息</h2>
+                    <form onsubmit="alert('感谢您的留言！我们会尽快回复。'); return false;">
+                        <div class="form-group">
+                            <label>你的姓名</label>
+                            <input type="text" placeholder="请输入你的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <label>邮箱地址</label>
+                            <input type="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>问题类型</label>
+                            <select>
+                                <option>技术支持</option>
+                                <option>购买咨询</option>
+                                <option>功能建议</option>
+                                <option>商务合作</option>
+                                <option>其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>留言内容</label>
+                            <textarea placeholder="请详细描述你的问题或建议..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">发送消息</button>
+                    </form>
+                </div>
+
+                <!-- 联系信息 -->
+                <div class="contact-info">
+                    <h2>其他联系方式</h2>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📧</div>
+                            <div class="contact-method-text">
+                                <h4>邮箱</h4>
+                                <p><a href="mailto:support@iselect.com.cn">support@iselect.com.cn</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon">💬</div>
+                            <div class="contact-method-text">
+                                <h4>微信</h4>
+                                <p>搜索：iSelect助手</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon">🕐</div>
+                            <div class="contact-method-text">
+                                <h4>服务时间</h4>
+                                <p>周一至周五 9:00-18:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq">
+                        <h3>常见问题</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">Q: 如何购买 Pro 版本？</div>
+                            <div class="faq-answer">A: 下载安装后，在软件内可以直接购买。支持支付宝和微信支付。</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">Q: 支持 Windows 系统吗？</div>
+                            <div class="faq-answer">A: 目前支持 macOS 10.15+，Windows 版本正在开发中。</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">Q: 可以离线使用吗？</div>
+                            <div class="faq-answer">A: 可以，所有功能都是本地离线处理，不会上传你的照片到服务器。</div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">Q: 如何升级到 Pro？</div>
+                            <div class="faq-answer">A: 点击软件内的"升级 Pro"按钮，按提示完成支付即可。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">◈</span>
+                        <span class="logo-text">iSelect</span>
+                    </a>
+                    <p>专为摄影师打造的 AI 智能选片工具</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>产品</h4>
+                        <a href="features.html">功能介绍</a>
+                        <a href="pricing.html">价格方案</a>
+                        <a href="download.html">下载使用</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>支持</h4>
+                        <a href="contact.html">联系我们</a>
+                        <a href="#">使用教程</a>
+                        <a href="#">常见问题</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>法律</h4>
+                        <a href="#">隐私政策</a>
+                        <a href="#">服务条款</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 iSelect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
